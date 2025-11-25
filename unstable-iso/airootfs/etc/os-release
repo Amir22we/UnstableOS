@@ -1,0 +1,6 @@
+NAME="Unstable OS"
+ID=unstable
+PRETTY_NAME="Unstable OS"
+BUILD_ID=rolling
+HOME_URL="https://github.com/Amir22we/UnstableOS"
+LOGO=unstable
