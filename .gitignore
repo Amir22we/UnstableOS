@@ -1,0 +1,9 @@
+# Времянка
+unstable-iso/out/
+unstable-iso/work/
+
+# iso в корне 
+*.iso
+# мусор
+*.log
+*.tmp 
