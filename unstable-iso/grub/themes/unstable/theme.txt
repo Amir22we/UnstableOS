@@ -1,0 +1,18 @@
+title-text: "Unstable OS"
+title-font: "DejaVu Sans Mono"
+title-color: "#FFFFFF"
+
+desktop-color: "#000000"
+desktop-image: "background.png"
+
+terminal-left: 20%
+terminal-top: 20%
+terminal-width: 60%
+terminal-height: 60%
+
++ boot_menu {
+    left = 20%
+    top = 60%
+    width = 60%
+    height = 20%
+}
